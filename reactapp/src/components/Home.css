@@ -1,0 +1,131 @@
+.home-container {
+  display: flex;
+  height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  background: #1e293b;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.sidebar .logo {
+  font-size: 22px;
+  margin-bottom: 30px;
+}
+
+.sidebar nav button {
+  background: none;
+  border: none;
+  color: #fff;
+  padding: 12px;
+  text-align: left;
+  cursor: pointer;
+  font-size: 16px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  transition: background 0.3s;
+}
+
+.sidebar nav button:hover {
+  background: #334155;
+}
+
+/* Dashboard */
+.dashboard {
+  flex: 1;
+  padding: 30px;
+  background: #f9fafb;
+  overflow-y: auto;
+}
+
+.dashboard-header {
+  margin-bottom: 20px;
+}
+
+/* Utilities */
+.utilities-grid {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.utility-card {
+  flex: 1;
+  height: 80px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.utility-card:hover {
+  transform: translateY(-3px);
+}
+
+/* Folders */
+.folders-section h2,
+.recent-section h2 {
+  margin-bottom: 15px;
+}
+
+.folders-grid {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.folder-card {
+  flex: 1;
+  padding: 20px;
+  border-radius: 12px;
+  color: #fff;
+  min-height: 100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Recent Documents */
+.recent-grid {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.recent-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  width: 250px;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.recent-preview .preview-box {
+  height: 120px;
+  background: #e5e7eb;
+  border-radius: 8px;
+}
+
+.recent-info h4 {
+  font-size: 16px;
+  margin: 0;
+}
+
+.recent-info p {
+  margin: 2px 0;
+  font-size: 14px;
+  color: #6b7280;
+}

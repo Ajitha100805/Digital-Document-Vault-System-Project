@@ -1,0 +1,77 @@
+/* Background image */
+.landing-container {
+  height: 100vh;
+  width: 100%;
+  background: url("https://bmiimaging.com/wp-content/uploads/2024/07/iStock-1647734399-scaled.jpg")
+    no-repeat center center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+/* Dark overlay */
+.landing-overlay {
+  background: rgba(0, 0, 0, 0.50);
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Card content */
+.landing-card {
+  text-align: center;
+  color: #fff;
+  padding: 40px 60px;
+  background: rgba(0, 0, 0, 0.5);
+  border-radius: 15px;
+  box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+.landing-title {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.landing-subtitle {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  color: #ddd;
+}
+
+/* Buttons */
+.landing-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.btn {
+  padding: 12px 28px;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-login {
+  background-color: #4caf50;
+  color: #fff;
+}
+
+.btn-login:hover {
+  background-color: #45a049;
+}
+
+.btn-register {
+  background-color: #008cba;
+  color: #fff;
+}
+
+.btn-register:hover {
+  background-color: #007bb5;
+}
